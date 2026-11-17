@@ -48,7 +48,7 @@ This study had 2 goals. First, describe how EV charger and solar permits changed
 Building-permit records came from the CIRB for Sacramento and Rancho Cordova. Permits were classified as EV charger installations or solar photovoltaic installations. Counts for 2020 and 2024 and permit valuations for 2023-2024 were tabulated.
 
 ### Emissions Model
-We modeled emissions effects under low, central and high scenarios (**Table 1**). The CO₂ avoided by new chargers was calculated as (new charger permits) × (gasoline cars replaced per charger) × (gasoline car emissions − EV electricity emissions). The solar savings not realized were calculated as (decline in solar installations) × (system size in kW) × (CO₂ offset per kW per year).
+Emissions effects were modeled under low, central and high scenarios (**Table 1**). The CO₂ avoided by new chargers was calculated as (new charger permits) × (gasoline cars replaced per charger) × (gasoline car emissions − EV electricity emissions). The solar savings not realized were calculated as (decline in solar installations) × (system size in kW) × (CO₂ offset per kW per year).
 
 **Table 1. Emissions Model Assumptions**
 
