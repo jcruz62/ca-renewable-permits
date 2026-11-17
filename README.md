@@ -1,5 +1,7 @@
 # Renewable Energy Permits and Carbon Footprint: Sacramento & Rancho Cordova
 
+**Full write-up:** [REPORT.md](REPORT.md) (JAMA-style: key points, structured abstract, methods, results, discussion)
+
 **Jade Cruz** · Research Analyst, California Homebuilding Foundation (Jul – Dec 2024)
 
 From 2020 to 2024, how did residential renewable-energy installations change in Sacramento and Rancho Cordova, and what do those changes mean for CO₂ emissions? The data are **Construction Industry Research Board (CIRB)** building permits. This repo holds the cleaned-up numbers and a transparent recalculation of the emissions estimates from the original paper.
