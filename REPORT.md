@@ -1,6 +1,6 @@
 # Residential Renewable Energy Permits and Estimated Carbon Dioxide Effects in Sacramento and Rancho Cordova, California, 2020-2024
 
-**Jade Cruz**
+Jade Cruz
 California Homebuilding Foundation (2024); revised analysis 2026
 Original Investigation · Environmental Health
 
@@ -67,7 +67,7 @@ Beyond emissions, renewable energy supports jobs and local investment. In 2023, 
 Building-permit records came from the CIRB for Sacramento and Rancho Cordova.¹⁰ Permits were classified as EV charger installations or solar photovoltaic installations. Counts for 2020 and 2024 and permit valuations for 2023-2024 were tabulated. Large individual projects were reviewed to describe the type of investment being made.
 
 ### Emissions Model
-Emissions effects were modeled under low, central and high scenarios (**Table 1**). The CO₂ avoided by new chargers was calculated as:
+Emissions effects were modeled under low, central and high scenarios (Table 1). The CO₂ avoided by new chargers was calculated as:
 
 (new charger permits) × (gasoline cars replaced per charger) × (gasoline car emissions − EV electricity emissions).
 
@@ -90,7 +90,7 @@ The central gasoline value (4.35 t) comes from 489 gallons per year × 8.887 kg 
 ## Results
 
 ### Permit Trends
-EV charger permits increased sharply in both cities, while solar installations declined (**Table 2**; **Figure 1**).
+EV charger permits increased sharply in both cities, while solar installations declined (Table 2; Figure 1).
 
 **Table 2. Permit Counts, 2020 vs 2024**
 
@@ -108,7 +108,7 @@ EV charger permits increased sharply in both cities, while solar installations d
 In 2023-2024, Sacramento logged 2574 renewable-energy permits, and the 1892 with valuations totaled $26.8 million. Rancho Cordova logged 482 permits, and the 255 with valuations totaled $4.7 million. Sacramento's largest EV projects were Tesla Supercharger stations at Delta Shores Circle ($501 500) and Point West Way ($389 000), which provide fast charging for long-distance travel. Rancho Cordova's EV investment focused more on expanding charging access in suburban neighborhoods. Despite the overall decline in residential solar, large commercial projects continued: a 420.42-kW solar system in Sacramento was valued at $749 002.
 
 ### Estimated Emissions Effects
-Under central assumptions, the 921 new EV charger permits avoid about 3360 t CO₂ per year: 2950 t in Sacramento and 420 t in Rancho Cordova (**Table 3**; **Figure 2**). The 369 fewer solar installations correspond to about 740 t per year of emissions savings not realized.
+Under central assumptions, the 921 new EV charger permits avoid about 3360 t CO₂ per year: 2950 t in Sacramento and 420 t in Rancho Cordova (Table 3; Figure 2). The 369 fewer solar installations correspond to about 740 t per year of emissions savings not realized.
 
 **Table 3. Estimated Annual CO₂ Effects, t/y**
 
