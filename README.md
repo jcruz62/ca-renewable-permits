@@ -29,12 +29,6 @@ From 2020 to 2024, how did residential renewable-energy installations change in 
 
 All assumptions are listed at the top of [`analysis/emissions_estimates.py`](analysis/emissions_estimates.py). The biggest unknown is how many gasoline cars each new charger permit actually replaces (0.5–3).
 
-### Corrections to the 2025 paper
-1. "5,835,000 t CO₂ prevented by EV infrastructure" was not a reduction. It is the emissions of *all* 1,357,361 registered Sacramento vehicles if every one were gasoline (× 4.3 t). Applying the same per-charger logic the paper used for Rancho Cordova gives about 3,000 t/yr for Sacramento.
-2. EV electricity wasn't subtracted. An EV on California's grid still emits about 0.5–0.9 t/yr, so the net saving per car is about 3.6 t, not 4.3.
-3. "Over 4,000 t of lost solar offsets" doesn't follow from the paper's own inputs: 369 fewer installs × 5 kW × 1.5 t/kW = 2,768 t. The 1.5 t/kW/yr factor is also several times higher than California's grid supports (about 0.25–0.65). With realistic factors, the lost offset is about 740 t/yr.
-4. Comparing only the 2020 and 2024 endpoints can be swayed by one unusual year. Permits are also not the same as completed installations or vehicles on the road.
-
 ## Reproduce
 ```bash
 pip install pandas matplotlib
