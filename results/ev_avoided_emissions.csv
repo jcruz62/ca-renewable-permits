@@ -1,0 +1,7 @@
+city,scenario,new_chargers,avoided_tonnes_per_year
+Sacramento,low,807,1231
+Sacramento,central,807,2946
+Sacramento,high,807,8958
+Rancho Cordova,low,114,174
+Rancho Cordova,central,114,416
+Rancho Cordova,high,114,1265

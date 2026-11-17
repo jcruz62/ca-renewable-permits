@@ -1,0 +1,9 @@
+city,category,year,count,source
+Sacramento,ev_charger_permits,2020,12,CIRB permit data (as reported in final paper)
+Sacramento,ev_charger_permits,2024,819,CIRB permit data (as reported in final paper)
+Rancho Cordova,ev_charger_permits,2020,17,CIRB permit data (as reported in final paper)
+Rancho Cordova,ev_charger_permits,2024,131,CIRB permit data (as reported in final paper)
+Sacramento,solar_pv_installations,2020,665,CIRB permit data (as reported in final paper)
+Sacramento,solar_pv_installations,2024,552,CIRB permit data (as reported in final paper)
+Rancho Cordova,solar_pv_installations,2020,301,CIRB permit data (as reported in final paper)
+Rancho Cordova,solar_pv_installations,2024,45,CIRB permit data (as reported in final paper)

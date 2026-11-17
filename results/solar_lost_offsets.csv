@@ -1,0 +1,7 @@
+city,scenario,fewer_installations,lost_offset_tonnes_per_year
+Sacramento,low,113,113
+Sacramento,central,113,226
+Sacramento,high,113,514
+Rancho Cordova,low,256,256
+Rancho Cordova,central,256,512
+Rancho Cordova,high,256,1165
